@@ -133,6 +133,24 @@ W ramach przedmiotu prowadzone są:
     <td>Laby</td>
     <td>Python: Zapoznanie z wbudowanymi bibliotekami do analizy formuł logicznych i wbudowanymi SAT-Solverami. Możliwości, funkcjonalności, problemy.</td>
   </tr>
+  <tr>
+    <td rowspan="2">28.05</td>
+    <td>Wykład</td>
+    <td>Prezentacje projektów (23.06)</td>
+  </tr>
+  <tr>
+    <td>Laby</td>
+    <td>Konsultacje implementacji wykonanej na potrzeby projektu zaliczeniowego.</td>
+  </tr>
+  <tr>
+    <td rowspan="2">11.06</td>
+    <td>Wykład</td>
+    <td>Szczegółowe wykorzystanie metod formalnych do weryfikacji protokołów kryptograficznych. Język choreografii. Applied Pi-Calculus - podstawy. System Proverif.</td>
+  </tr>
+  <tr>
+    <td>Laby</td>
+    <td>Kolokwium.</td>
+  </tr>
 </tbody></table>
 
 ## Sposób oceny 
